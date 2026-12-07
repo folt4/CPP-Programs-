@@ -18,7 +18,7 @@ A simple console-based Rock Paper Scissors game where users can play against the
 - Basic Programming Fundamentals
 - Conditional Statements
 - if-else and Switch
-- <cmath>, <ctime> and <cstdlib> libraries are used in these programs.
+- cmath, ctime and cstdlib libraries are used in these programs.
 
 ## 🎯 Purpose
 The purpose of this repository is to practice C++ programming, strengthen problem-solving skills, and build projects while learning software development.
