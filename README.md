@@ -13,17 +13,25 @@ A C++ project designed to generate electricity bills based on user input.
 ### 3. Rock Paper Scissors Game
 A simple console-based Rock Paper Scissors game where users can play against the computer.
 
+### 4. Character Cipher Machine
+A C++ program that works with character encryption and decryption. It allows users to transform text using basic character manipulation and programming logic.
+
 ## 🛠️ Technologies Used
+
 - C++
 - Basic Programming Fundamentals
 - Conditional Statements
 - if-else and Switch
-- cmath, ctime and cstdlib libraries are used in these programs.
+- Loops
+- Character Manipulation
+- cmath, ctime and cstdlib libraries
 
 ## 🎯 Purpose
+
 The purpose of this repository is to practice C++ programming, strengthen problem-solving skills, and build projects while learning software development.
 
 ## 👨‍💻 Author
+
 **Aazar Khan**
 
 ---
