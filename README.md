@@ -14,7 +14,10 @@ A C++ project designed to generate electricity bills based on user input.
 A simple console-based Rock Paper Scissors game where users can play against the computer.
 
 ### 4. Character Cipher Machine
-A C++ program that works with character encryption and decryption. It allows users to transform text using basic character manipulation and programming logic.
+A C++ program that works with character encryption and decryption using basic character manipulation and programming logic.
+
+### 5. CGPA Calculator
+A simple C++ program that calculates CGPA using user input and if-else decision-making concepts.
 
 ## 🛠️ Technologies Used
 
@@ -24,6 +27,7 @@ A C++ program that works with character encryption and decryption. It allows use
 - if-else and Switch
 - Loops
 - Character Manipulation
+- Decision-Making Concepts
 - cmath, ctime and cstdlib libraries
 
 ## 🎯 Purpose
