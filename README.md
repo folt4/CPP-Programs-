@@ -35,6 +35,17 @@ A C++ program that calculates parcel delivery charges based on dimensions, actua
 - Estimated delivery time.
 - Formatted shipping receipt generation.
 
+### 7. Menu-Driven Mathematical Operations
+A menu-driven C++ program that uses separate user-defined functions to perform different mathematical operations.
+
+**Features:**
+- Check whether a number is even or odd.
+- Calculate the factorial of a number.
+- Check whether a number is prime.
+- Separate functions for each operation.
+- Menu-driven interface for selecting operations.
+- Function calling and modular programming.
+
 ## 🛠️ Technologies & Concepts Used
 
 - C++
@@ -43,19 +54,24 @@ A C++ program that calculates parcel delivery charges based on dimensions, actua
 - Conditional Statements (if-else)
 - Switch Statements
 - Loops
+- User-Defined Functions
+- Function Calling
+- Modular Programming
+- Menu-Driven Programming
 - Character Manipulation
 - Random Number Generation
 - Input Validation
 - Mathematical Calculations
 - String Manipulation
 - Basic Billing and Calculation Logic
-- C++ Standard Libraries:
-  - `iostream`
-  - `iomanip`
-  - `string`
-  - `cmath`
-  - `ctime`
-  - `cstdlib`
+
+**C++ Standard Libraries:**
+- `iostream`
+- `iomanip`
+- `string`
+- `cmath`
+- `ctime`
+- `cstdlib`
 
 ## 🎯 Purpose
 
